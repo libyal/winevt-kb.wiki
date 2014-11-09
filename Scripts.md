@@ -22,7 +22,10 @@ The main database: winevt-db contains the following tables:
 * message_file_per_event_log_provider; the table that links message (resource) files to Event Log providers.
 
 ```
-SELECT event_log_providers.log_source, event_log_providers.log_type, message_files.message_filename FROM event_log_providers, message_file_per_event_log_provider, message_files WHERE event_log_providers.event_log_provider_key == message_file_per_event_log_provider.event_log_provider_key AND message_file_per_event_log_provider.message_file_key == message_files.message_file_key;
+SELECT event_log_providers.log_source, event_log_providers.log_type, message_files.message_filename \
+FROM event_log_providers, message_file_per_event_log_provider, message_files \
+WHERE event_log_providers.event_log_provider_key == message_file_per_event_log_provider.event_log_provider_key  \
+AND message_file_per_event_log_provider.message_file_key == message_files.message_file_key;
 ```
 
 # export.py
