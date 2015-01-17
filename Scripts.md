@@ -41,7 +41,11 @@ The message resource database database: winevt-db contains the following tables:
 Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version of the message.
 
 # export.py
-**TODO**
+The script export.py exports the Windows Event Log message resources from the intermediate storage to different output formats. It currently supports the following output formats:
+
+* text dump to stdout (default);
+* asciidoc reference documentation;
+* portable message resource database;
 
 ## Portable message resource database
 The export.py script will create a single SQLite database file: winevt-rc.db. This message resource database contains the following tables:
