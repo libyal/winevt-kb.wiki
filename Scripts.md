@@ -34,11 +34,11 @@ AND message_file_per_event_log_provider.message_file_key == message_files.messag
 ### The message resource database
 The message resource database database: winevt-db contains the following tables:
 
-* language_per_message_file;
+* language_per_message_file; the table that contains the languages available in a message file;
 * message_files; the table that contains information about the message (resource) files;
-* message_table_$LCID_$VERSION;
+* message_table_$LCID_$VERSION; the table that contains a language and message file specific message table resource.
 
-Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version.
+Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version of the message.
 
 # export.py
 **TODO**
@@ -48,6 +48,6 @@ The export.py script will create a single SQLite database file: winevt-rc.db. Th
 
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
-* message_table_$LCID;
+* message_table_$LCID; the table that contains a language and message file specific message table resource.
 
 Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
