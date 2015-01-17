@@ -1,5 +1,6 @@
 # extract.py
 The script extract.py extracts the Windows Event Log message resources from the various resource files. It will:
+
 * determine the Windows Event Log provides from the Registry
 * read the messages tables from the PE/COFF resource files
 
@@ -12,11 +13,13 @@ The SQLite databases are intended as an intermediate storage that can be used to
 
 ## Intermediate storage
 The extract.py script will create multiple types of SQLite database files, namely:
+
 * winevt-db/winevt-kb.db; the main database that contains information about the Event Log providers and message (resource) files;
 * winevt-db/*.db; the message resource databases that contain the Windows Event Log message resources extracted from the resource files.
 
 ### The main database: winevt-db
 The main database: winevt-db contains the following tables:
+
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
 * message_file_per_event_log_provider; the table that links message (resource) files to Event Log providers.
@@ -28,5 +31,23 @@ WHERE event_log_providers.event_log_provider_key == message_file_per_event_log_p
 AND message_file_per_event_log_provider.message_file_key == message_files.message_file_key;
 ```
 
+### The message resource database
+The message resource database database: winevt-db contains the following tables:
+
+* language_per_message_file;
+* message_files; the table that contains information about the message (resource) files;
+* message_table_$LCID_$VERSION;
+
+Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version.
+
 # export.py
 **TODO**
+
+## Portable message resource database
+The export.py script will create a single SQLite database file: winevt-rc.db. This message resource database contains the following tables:
+
+* event_log_providers; the table that contains information about the Event Log providers;
+* message_files; the table that contains information about the message (resource) files;
+* message_table_$LCID;
+
+Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
