@@ -52,6 +52,6 @@ The export.py script will create a single SQLite database file: winevt-rc.db. Th
 
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
-* $ID_message_table_$LCID; the table that contains a language and message file specific message table resource.
+* message_table_$ID_$LCID; the table that contains a language and message file specific message table resource.
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
