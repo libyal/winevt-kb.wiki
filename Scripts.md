@@ -34,8 +34,8 @@ AND message_file_per_event_log_provider.message_file_key == message_files.messag
 ### The message resource database
 The message resource database database: winevt-db contains the following tables:
 
-* language_per_messages; the table that contains the languages of the messages available in a message file;
-* language_per_strings; the table that contains the languages of the strings available in a message file;
+* language_per_message_table; the table that contains the languages of the messages available in a message file;
+* language_per_string_table; the table that contains the languages of the strings available in a message file;
 * message_files; the table that contains information about the message (resource) files;
 * message_table_$LCID_$VERSION; the table that contains a language and message file specific message table resource;
 * string_table_$LCID_$VERSION; the table that contains a language and message file specific string (table) resource.
