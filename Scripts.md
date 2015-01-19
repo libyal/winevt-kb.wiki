@@ -36,9 +36,9 @@ The message resource database database: winevt-db contains the following tables:
 
 * message_files; the table that contains information about the message (resource) files;
 * message_table_$LCID_$VERSION; the table that contains a language and message file specific message-table resource;
-* message_table_per_language; the table that contains the languages of the message-tables available in a message file;
+* message_table_languages; the table that contains the languages of the message-tables available in a message file;
 * string_table_$LCID_$VERSION; the table that contains a language and message file specific string-table resource;
-* string_table_per_language; the table that contains the languages of the string-tables available in a message file.
+* string_table_languages; the table that contains the languages of the string-tables available in a message file.
 
 Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version of the message.
 
@@ -55,6 +55,8 @@ The export.py script will create a single SQLite database file: winevt-rc.db. Th
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
 * message_table_$ID_$LCID; the table that contains a language and message file specific message-table resource;
-* string_table_$ID_$LCID; the table that contains a language and message file specific string-table resource.
+* message_table_languages; the table that contains the languages of the message-tables available in a message file;
+* string_table_$ID_$LCID; the table that contains a language and message file specific string-table resource;
+* string_table_languages; the table that contains the languages of the string-tables available in a message file.
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
