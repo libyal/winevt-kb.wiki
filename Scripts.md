@@ -49,6 +49,11 @@ The script export.py exports the Windows Event Log message resources from the in
 * asciidoc reference documentation;
 * portable message resource database;
 
+By default export.py will output the extracted data to stdout. To create a portable message resource database run:
+```
+python export.py --db winevt-rc.db ./winevt-db/
+```
+
 ## Portable message resource database
 The export.py script will create a single SQLite database file: winevt-rc.db. This message resource database contains the following tables:
 
