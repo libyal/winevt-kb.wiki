@@ -89,4 +89,4 @@ Attribute value | Description
 --- | ---
 20150315 | The first version of Portable message resource database with a metadata table.
 
-Earlier versions did not include a version indicator.
+Earlier versions did not include a version indicator, which are recommended not to be used.
