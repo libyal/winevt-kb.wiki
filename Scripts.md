@@ -81,9 +81,12 @@ Attribute value | Description
 pep3101 | the message strings are stored in Python format() style ([PEP 3013](https://www.python.org/dev/peps/pep-3101/))
 wrc | the message strings are stored in "native" Windows Resource format
 
+Earlier versions did not include a string format indicator and use the wrc format.
+
 #### Versions
 
 Attribute value | Description
 --- | ---
-20150215 | The first version of Portable message resource database with a metadata table. Earlier versions did not include a version indicator.
+20150215 | The first version of Portable message resource database with a metadata table.
 
+Earlier versions did not include a version indicator.
