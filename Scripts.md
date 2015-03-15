@@ -71,8 +71,8 @@ Where $ID is the message_file_key in the message_files table and $LCID is the [l
 
 Attribute name | Description
 --- | --- 
-string_format | indicates the format in which the message strings are stored.
-version | indicates the version of the database
+string_format | the format in which the message strings are stored
+version | the database version
 
 #### String format
 
