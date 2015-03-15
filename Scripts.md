@@ -66,3 +66,24 @@ The export.py script will create a single SQLite database file: winevt-rc.db. Th
 * string_table_languages; the table that contains the languages of the string-tables available in a message file.
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
+
+### Metadata
+
+Attribute name | Description
+--- | --- 
+string_format | indicates the format in which the message strings are stored.
+version | indicates the version of the database
+
+#### String format
+
+Attribute value | Description
+--- | ---
+pep3101 | the message strings are stored in Python format() style ([PEP 3013](https://www.python.org/dev/peps/pep-3101/))
+wrc | the message strings are stored in "native" Windows Resource format
+
+#### Versions
+
+Attribute value | Description
+--- | ---
+20150215 | The first version of Portable message resource database with a metadata table. Earlier versions did not include a version indicator.
+
