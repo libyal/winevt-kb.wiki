@@ -57,6 +57,7 @@ python export.py --db winevt-rc.db ./winevt-db/
 ## Portable message resource database
 The export.py script will create a single SQLite database file: winevt-rc.db. This message resource database contains the following tables:
 
+* metadata; the table that contains information about the Portable message resource database;
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
 * message_table_$ID_$LCID; the table that contains a language and message file specific message-table resource;
