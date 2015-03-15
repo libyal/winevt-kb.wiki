@@ -78,7 +78,7 @@ version | the database version
 
 Attribute value | Description
 --- | ---
-pep3101 | the message strings are stored in Python format() style ([PEP 3013](https://www.python.org/dev/peps/pep-3101/))
+pep3101 | the message strings are stored in Python format() style ([PEP 3101](https://www.python.org/dev/peps/pep-3101/))
 wrc | the message strings are stored in Windows Resource format
 
 Earlier versions did not include a string format indicator and use the wrc format by default.
