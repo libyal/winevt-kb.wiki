@@ -87,6 +87,6 @@ Earlier versions did not include a string format indicator and use the wrc forma
 
 Attribute value | Description
 --- | ---
-20150215 | The first version of Portable message resource database with a metadata table.
+20150315 | The first version of Portable message resource database with a metadata table.
 
 Earlier versions did not include a version indicator.
