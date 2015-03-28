@@ -6,7 +6,7 @@ The script extract.py extracts the Windows Event Log message resources from the 
 
 By default extract.py will output the extracted data to stdout. To store the Windows Event Log message resources in SQLite databases run:
 ```
-./extract.py --db ./winevt-db/ ~/Images/win7.qcow2
+./extract.py --db ./winevt-kb/ ~/Images/win7.qcow2
 ```
 
 The SQLite databases are intended as an intermediate storage that can be used to analyze Windows Event Log message resources of different versions of Windows and the export.py script should be used to create a portable version of the data.
@@ -14,11 +14,11 @@ The SQLite databases are intended as an intermediate storage that can be used to
 ## Intermediate storage
 The extract.py script will create multiple types of SQLite database files, namely:
 
-* winevt-db/winevt-kb.db; the main database that contains information about the Event Log providers and message (resource) files;
-* winevt-db/*.db; the message resource databases that contain the Windows Event Log message resources extracted from the resource files.
+* winevt-kb/winevt-kb.db; the main database that contains information about the Event Log providers and message (resource) files;
+* winevt-kb/*.db; the message resource databases that contain the Windows Event Log message resources extracted from the resource files.
 
-### The main database: winevt-db
-The main database: winevt-db contains the following tables:
+### The main database: winevt-kb
+The main database: winevt-kb contains the following tables:
 
 * event_log_providers; the table that contains information about the Event Log providers;
 * message_files; the table that contains information about the message (resource) files;
@@ -32,7 +32,7 @@ AND message_file_per_event_log_provider.message_file_key == message_files.messag
 ```
 
 ### The message resource database
-The message resource database database: winevt-db contains the following tables:
+The message resource database database: winevt-kb contains the following tables:
 
 * message_files; the table that contains information about the message (resource) files;
 * message_table_$LCID_$VERSION; the table that contains a language and message file specific message-table resource;
@@ -51,7 +51,7 @@ The script export.py exports the Windows Event Log message resources from the in
 
 By default export.py will output the extracted data to stdout. To create a portable message resource database run:
 ```
-./export.py --db winevt-rc.db ./winevt-db/
+./export.py --db winevt-rc.db ./winevt-kb/
 ```
 
 ## Portable message resource database
