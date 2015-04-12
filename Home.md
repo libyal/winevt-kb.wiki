@@ -9,5 +9,5 @@ Dependencies:
 * [pywrc](https://github.com/libyal/libwrc/); Python-bindings to access the Windows Resource Compiler (WRC) format
 
 Also see:
-* [libevt](https://code.google.com/p/libevt/); library and tooling to access the Windows Event Log (EVT) format.
-* [libevtx](https://code.google.com/p/libevtx/); library and tooling to access the Windows XML Event Log (EVTX) format.
+* [libevt](https://github.com/libyal/libevt/); library and tooling to access the Windows Event Log (EVT) format.
+* [libevtx](https://github.com/libyal/libevtx/); library and tooling to access the Windows XML Event Log (EVTX) format.
