@@ -17,4 +17,4 @@ Also see:
 
 [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
 --- | --- | --- 
-[![build status](https://travis-ci.org/log2timeline/winevt-kb.svg?branch=master)](https://travis-ci.org/log2timeline/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![Coverage Status](https://coveralls.io/repos/log2timeline/winevt-kb/badge.svg?branch=master)](https://coveralls.io/r/log2timeline/winevt-kb?branch=master)
+[![build status](https://travis-ci.org/libyal/winevt-kb.svg?branch=master)](https://travis-ci.org/libyal/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![Coverage Status](https://coveralls.io/repos/libyal/winevt-kb/badge.svg?branch=master)](https://coveralls.io/r/libyal/winevt-kb?branch=master)
