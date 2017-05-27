@@ -1,4 +1,6 @@
-winevt-kb is a project dedicated to various Windows Event Log resources initially intended for forensics analysis.
+winevt-kb is a project to build a Windows Event Log knowledge base.
+
+winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Log resources.
 
 **Note that this a continuous work in progress**
 
