@@ -11,6 +11,7 @@ winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Lo
 [![build status](https://travis-ci.org/libyal/winevt-kb.svg?branch=master)](https://travis-ci.org/libyal/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![codecov](https://codecov.io/gh/libyal/winevt-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winevt-kb) | [![PyPI version](https://badge.fury.io/py/winevtrc.svg)](https://badge.fury.io/py/winevtrc)
 
 ### Dependencies
+
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
 * [pyregf](https://github.com/libyal/libregf/); Python-bindings to access the Windows NT Registry File (REGF) format
 * [pyexe](https://github.com/libyal/libexe/); Python-bindings to access the executable (EXE) format
