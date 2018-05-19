@@ -6,9 +6,9 @@ winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Lo
 
 ### Project status
 
-[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/) | [PyPI](https://pypi.python.org/pypi)
+[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-[![build status](https://travis-ci.org/libyal/winevt-kb.svg?branch=master)](https://travis-ci.org/libyal/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![Coverage Status](https://coveralls.io/repos/libyal/winevt-kb/badge.svg?branch=master)](https://coveralls.io/r/libyal/winevt-kb?branch=master) | [![PyPI version](https://badge.fury.io/py/winevtrc.svg)](https://badge.fury.io/py/winevtrc)
+[![build status](https://travis-ci.org/libyal/winevt-kb.svg?branch=master)](https://travis-ci.org/libyal/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![codecov](https://codecov.io/gh/libyal/winevt-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winevt-kb) | [![PyPI version](https://badge.fury.io/py/winevtrc.svg)](https://badge.fury.io/py/winevtrc)
 
 ### Dependencies
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
