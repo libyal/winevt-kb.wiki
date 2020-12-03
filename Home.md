@@ -1,14 +1,16 @@
 winevt-kb is a project to build a Windows Event Log knowledge base.
 
-winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Log resources.
+This project is a continuation of the libevt and libevtx application specific Windows Event Log messages documentation.
 
 **Note that this a continuous work in progress**
 
+winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Log resources.
+
 ### Project status
 
-[Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+[Github Actions](https://github.com/libyal/winevt-kb/actions) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-[![build status](https://travis-ci.com/libyal/winevt-kb.svg?branch=master)](https://travis-ci.com/libyal/winevt-kb) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![codecov](https://codecov.io/gh/libyal/winevt-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winevt-kb) | [![PyPI version](https://badge.fury.io/py/winevtrc.svg)](https://badge.fury.io/py/winevtrc)
+![test_docker](https://github.com/libyal/winevt-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/wefxn5t199aqc57s?svg=true)](https://ci.appveyor.com/project/joachimmetz/winevt-kb) | [![codecov](https://codecov.io/gh/libyal/winevt-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winevt-kb) | [![PyPI version](https://badge.fury.io/py/winevtrc.svg)](https://badge.fury.io/py/winevtrc)
 
 ### Dependencies
 
