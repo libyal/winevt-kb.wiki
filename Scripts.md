@@ -20,25 +20,17 @@ The extract.py script will create multiple types of SQLite database files, namel
 ### The main database: winevt-kb
 The main database: winevt-kb contains the following tables:
 
-* event_log_providers; the table that contains information about the Event Log providers;
-* message_files; the table that contains information about the message (resource) files;
-* message_file_per_event_log_provider; the table that links message (resource) files to Event Log providers.
-
-```
-SELECT event_log_providers.log_source, event_log_providers.log_type, message_files.message_filename \
-FROM event_log_providers, message_file_per_event_log_provider, message_files \
-WHERE event_log_providers.event_log_provider_key == message_file_per_event_log_provider.event_log_provider_key  \
-AND message_file_per_event_log_provider.message_file_key == message_files.message_file_key;
-```
+* message_file_database; the table that contains information about the message (resource) file databases;
+* metadata; the table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata;
+* windows_eventlog_provider; the table that contains information about the Event Log providers;
 
 ### The message resource database
 The message resource database database: winevt-kb contains the following tables:
 
-* message_files; the table that contains information about the message (resource) files;
-* message_table_$LCID_$VERSION; the table that contains a language and message file specific message-table resource;
-* message_table_languages; the table that contains the languages of the message-tables available in a message file;
-
-Where $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers) and $VERSION is the file version of the message.
+* message_file; the table that contains information about the message (resource) file;
+* message_string; the table that contains the message strings;
+* message_table; the table that contains information about the message-table resources;
+* metadata; the table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata;
 
 # export.py
 The script export.py exports the Windows Event Log message resources from the intermediate storage to different output formats. It currently supports the following output formats:
