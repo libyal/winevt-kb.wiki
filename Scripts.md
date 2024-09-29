@@ -69,6 +69,7 @@ event_log_providers | table that contains information about the Event Log provid
 message_files | table that contains information about the message (resource) files.
 message_table_$ID_$LCID | table that contains a language and message file specific message-table resource.
 message_table_languages | table that contains the languages of the message-tables available in a message file.
+message_file_per_event_log_provider | table that contains information about relationships between message (resource) files and Event Log providers.
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
 
