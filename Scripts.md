@@ -64,13 +64,20 @@ The export.py script will create a single SQLite database file: winevt-rc.db. Th
 
 Table name | Description
 --- | ---
-metadata; the table that contains information about the Portable message resource database.
+metadata | table that contains information about the Portable message resource database.
 event_log_providers | table that contains information about the Event Log providers.
 message_files | table that contains information about the message (resource) files.
 message_table_$ID_$LCID | table that contains a language and message file specific message-table resource.
 message_table_languages | table that contains the languages of the message-tables available in a message file.
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
+
+### Database version 20240929
+
+Table name | Description
+--- | ---
+metadata | table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata.
+windows_eventlog_provider | table that contains information about the Event Log providers.
 
 ### Metadata
 
@@ -93,5 +100,6 @@ Earlier versions did not include a string format indicator and use the wrc forma
 Attribute value | Description
 --- | ---
 20150315 | The first version of Portable message resource database with a metadata table. Note that this version does not support message string mappings.
+20240929 | Experimental work in progress version.
 
 Earlier versions did not include a version indicator, which are recommended not to be used.
