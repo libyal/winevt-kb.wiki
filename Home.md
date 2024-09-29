@@ -17,6 +17,7 @@ winevtrc is a Python module part of winevt-kb to allow reuse of Windows Event Lo
 * [dfVFS](https://github.com/log2timeline/dfvfs/); Digital Forensics Virtual File System
 * [pyregf](https://github.com/libyal/libregf/); Python-bindings to access the Windows NT Registry File (REGF) format
 * [pyexe](https://github.com/libyal/libexe/); Python-bindings to access the executable (EXE) format
+* [pyfwevt](https://github.com/libyal/pyfwevt/); Python-bindings to access Windows XML Event Log (EVTX) data types
 * [pywrc](https://github.com/libyal/libwrc/); Python-bindings to access the Windows Resource Compiler (WRC) format
 
 ### Also see
