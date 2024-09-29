@@ -29,6 +29,7 @@ The message resource database database: winevt-kb contains the following tables:
 
 * message_file; the table that contains information about the message (resource) file;
 * message_string; the table that contains the message strings;
+* message_string_mapping; the table that contains the message string mappings if used;
 * message_table; the table that contains information about the message-table resources;
 * metadata; the table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata;
 
