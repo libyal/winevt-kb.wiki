@@ -36,11 +36,11 @@ The message resource database database: winevt-kb contains the following tables:
 
 Table name | Description
 --- | ---
-message_file | table that contains information about the message (resource) file.
 message_string | table that contains the message strings.
 message_string_mapping | optional table that contains the message string mappings if used.
 message_table | table that contains information about the message-table resources.
 metadata | table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata.
+windows_eventlog_message_file | table that contains information about the message (resource) file.
 
 # export.py
 
@@ -78,7 +78,11 @@ Where $ID is the message_file_key in the message_files table and $LCID is the [l
 Table name | Description
 --- | ---
 metadata | table that contains the [attribute container storage](https://github.com/log2timeline/acstore) metadata.
+message_string | table that contains the message strings.
+message_string_mapping | optional table that contains the message string mappings if used.
+message_table | table that contains information about the message-table resources.
 windows_eventlog_provider | table that contains information about the Event Log providers.
+windows_eventlog_message_file | table that contains information about the message (resource) file.
 
 ### Metadata
 
