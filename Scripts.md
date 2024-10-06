@@ -73,6 +73,13 @@ message_file_per_event_log_provider | table that contains information about rela
 
 Where $ID is the message_file_key in the message_files table and $LCID is the [language code identifier](https://github.com/libyal/libfwnt/wiki/Language-Code-identifiers).
 
+#### Metadata
+
+Attribute name | Description
+--- | --- 
+string_format | the format in which the message strings are stored
+version | the database version
+
 ### Database version 20240929
 
 Table name | Description
@@ -84,14 +91,14 @@ winevtrc_message_string | table that contains the message strings.
 winevtrc_message_string_mapping | optional table that contains the message string mappings if used.
 winevtrc_message_table | table that contains information about the message-table resources.
 
-### Metadata
+#### Metadata
 
 Attribute name | Description
 --- | --- 
+format_version | [attribute container storage](https://github.com/log2timeline/acstore) format version
 string_format | the format in which the message strings are stored
-version | the database version
 
-#### String format
+### String formats
 
 Attribute value | Description
 --- | ---
@@ -100,7 +107,7 @@ wrc | the message strings are stored in Windows Resource format
 
 Earlier versions did not include a string format indicator and use the wrc format by default.
 
-#### Versions
+### Format versions
 
 Attribute value | Description
 --- | ---
